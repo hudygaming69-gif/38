@@ -1,0 +1,59 @@
+body {
+  font-family: Georgia;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+header,
+footer {
+  background-color: #824555;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  display: flex;
+}
+
+#lewa,
+#srodek {
+  width: 30%;
+  height: 350px;
+}
+
+#lewa {
+  background-color: #a26475;
+}
+
+#srodek {
+  background-color: #824555;
+}
+
+#prawa {
+  background-color: #a26470;
+  width: 40%;
+  height: 350px;
+  overflow: auto;
+}
+
+img {
+  float: left;
+  width: 50px;
+}
+
+table,
+p,
+dt {
+  margin: 10px;
+}
+
+dt {
+  padding-top: 20px;
+}
+
+td,
+th {
+  border: 3px solid #824555;
+  padding: 5px;
+}
